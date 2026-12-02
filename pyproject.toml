@@ -21,7 +21,7 @@ Issues = "https://github.com/MosetiReagan/lattice/issues"
 provision = ["cmake==4.4.5", "ninja==1.13.2"]
 dev = ["pytest>=8,<10", "pytest-asyncio>=1,<2", "ruff>=0.12,<1"]
 evaluation = [
-    "pyarrow==23.0.1",
+    "pyarrow==26.0.1",
 ]
 
 [project.scripts]
