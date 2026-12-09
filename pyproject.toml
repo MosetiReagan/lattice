@@ -18,7 +18,7 @@ Documentation = "https://github.com/MosetiReagan/lattice/tree/main/docs"
 Issues = "https://github.com/MosetiReagan/lattice/issues"
 
 [project.optional-dependencies]
-provision = ["cmake==4.4.5", "ninja==1.13.2"]
+provision = ["cmake==4.5.1", "ninja==1.13.2"]
 dev = ["pytest>=8,<10", "pytest-asyncio>=1,<2", "ruff>=0.12,<1"]
 evaluation = [
     "pyarrow==23.0.1",
